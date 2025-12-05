@@ -1,0 +1,1 @@
+{"name":"Local: count_ur_abc","url":"/Users/ishu/comps/lm-code-quest/count_ur_abc.py","tests":[{"id":1711892045714,"input":"4\nFUTURE MARATHONER LIVES HERE\nCODE QUEST IS FUN\nLOCKHEED MARTIN CORPORATION\nHELLO WORLD","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/lm-code-quest/count_ur_abc.py","group":"local","local":true}

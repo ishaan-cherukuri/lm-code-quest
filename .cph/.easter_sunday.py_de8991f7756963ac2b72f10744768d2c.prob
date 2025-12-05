@@ -1,0 +1,1 @@
+{"name":"Local: easter_sunday","url":"/Users/ishu/comps/lm-code-quest/easter_sunday.py","tests":[{"id":1713708801702,"input":"3\n2021\n2022\n2019","output":"2021/04/04\n2022/04/17\n2019/04/21"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/lm-code-quest/easter_sunday.py","group":"local","local":true}

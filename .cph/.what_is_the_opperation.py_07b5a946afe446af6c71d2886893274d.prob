@@ -1,0 +1,1 @@
+{"name":"Local: what_is_the_opperation","url":"/Users/ishu/comps/lm-code-quest/what_is_the_opperation.py","tests":[{"id":1724091642686,"input":"2\n7 3 4\n2 2 4","output":"Subtraction\nAddition"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/lm-code-quest/what_is_the_opperation.py","group":"local","local":true}
